@@ -1,0 +1,82 @@
+{
+  "description": "Bo du lieu kiem thu bai toan 8-puzzle phan theo 3 muc do (De, Trung binh, Kho) va 1 ca khong giai duoc",
+  "goal_state": [1, 2, 3, 4, 5, 6, 7, 8, 0],
+  "test_cases": [
+    {
+      "id": "TC01",
+      "name": "De 1 (4 buoc)",
+      "difficulty": "De",
+      "optimal_steps": 4,
+      "state": [1, 5, 2, 4, 0, 3, 7, 8, 6]
+    },
+    {
+      "id": "TC02",
+      "name": "De 2 (6 buoc)",
+      "difficulty": "De",
+      "optimal_steps": 6,
+      "state": [1, 5, 2, 4, 8, 3, 0, 7, 6]
+    },
+    {
+      "id": "TC03",
+      "name": "De 3 (8 buoc)",
+      "difficulty": "De",
+      "optimal_steps": 8,
+      "state": [0, 5, 2, 1, 8, 3, 4, 7, 6]
+    },
+    {
+      "id": "TC04",
+      "name": "Trung binh 1 (10 buoc)",
+      "difficulty": "Trung binh",
+      "optimal_steps": 10,
+      "state": [5, 8, 2, 1, 0, 3, 4, 7, 6]
+    },
+    {
+      "id": "TC05",
+      "name": "Trung binh 2 (12 buoc)",
+      "difficulty": "Trung binh",
+      "optimal_steps": 12,
+      "state": [5, 8, 2, 1, 7, 3, 0, 4, 6]
+    },
+    {
+      "id": "TC06",
+      "name": "Trung binh 3 (14 buoc)",
+      "difficulty": "Trung binh",
+      "optimal_steps": 14,
+      "state": [0, 8, 2, 5, 7, 3, 1, 4, 6]
+    },
+    {
+      "id": "TC07",
+      "name": "Trung binh 4 (16 buoc)",
+      "difficulty": "Trung binh",
+      "optimal_steps": 16,
+      "state": [8, 7, 2, 5, 0, 3, 1, 4, 6]
+    },
+    {
+      "id": "TC08",
+      "name": "Kho 1 (18 buoc)",
+      "difficulty": "Kho",
+      "optimal_steps": 18,
+      "state": [8, 7, 2, 5, 4, 3, 0, 1, 6]
+    },
+    {
+      "id": "TC09",
+      "name": "Kho 2 (20 buoc)",
+      "difficulty": "Kho",
+      "optimal_steps": 20,
+      "state": [8, 7, 0, 5, 4, 2, 1, 6, 3]
+    },
+    {
+      "id": "TC10",
+      "name": "Kho 3 (22 buoc)",
+      "difficulty": "Kho",
+      "optimal_steps": 22,
+      "state": [8, 4, 7, 5, 0, 2, 1, 6, 3]
+    }
+  ],
+  "unsolvable_case": {
+    "id": "TC_UNSOLVABLE",
+    "name": "Khong giai duoc (so nghich the le)",
+    "difficulty": "Khong giai duoc",
+    "state": [1, 2, 3, 4, 5, 6, 8, 7, 0]
+  }
+}
