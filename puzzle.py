@@ -29,6 +29,39 @@ OPPOSITE_MOVE = {
 }
 
 
+def is_valid_state(state: Tuple[int, ...]) -> bool:
+    """
+    Kiem tra trang thai co hop le hay khong.
+    Trang thai hop le phai co dung 9 phan tu la hoan vi cua cac so tu 0 den 8.
+    """
+    return len(state) == 9 and set(state) == set(range(9))
+
+
+def count_inversions(state: Tuple[int, ...]) -> int:
+    """
+    Dem so cap nghich the trong bang (bo qua o trong 0).
+    Cap nghich the la cap (a, b) ma a dung truoc b nhung a > b.
+    """
+    tiles = [x for x in state if x != 0]
+    inversions = 0
+    for i in range(len(tiles)):
+        for j in range(i + 1, len(tiles)):
+            if tiles[i] > tiles[j]:
+                inversions += 1
+    return inversions
+
+
+def is_solvable(state: Tuple[int, ...], goal: Tuple[int, ...] = GOAL_STATE) -> bool:
+    """
+    Kiem tra xem tu trang thai ban dau co the di toi trang thai dich hay khong.
+    Voi bang 3x3 (chieu rong le), hai trang thai co the chuyen doi qua lai
+    khi va chi khi so nghich the cua chung cung tinh chan le.
+    """
+    if not is_valid_state(state) or not is_valid_state(goal):
+        return False
+    return (count_inversions(state) % 2) == (count_inversions(goal) % 2)
+
+
 def get_neighbors(state: Tuple[int, ...]) -> List[Tuple[str, Tuple[int, ...]]]:
     """
     Sinh ra tat ca cac trang thai ke hop le tu trang thai hien tai.
