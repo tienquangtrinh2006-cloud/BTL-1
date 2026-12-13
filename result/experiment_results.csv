@@ -1,0 +1,41 @@
+﻿test_id,test_name,difficulty,optimal_steps,algorithm,found,steps,expanded,generated,max_frontier,time_ms,note
+TC01,De 1 (4 buoc),De,4,BFS,True,4,15,24,9,0.104,
+TC01,De 1 (4 buoc),De,4,DFS,True,34,102559,139488,32,268.866,Gioi han do sau = 35
+TC01,De 1 (4 buoc),De,4,A* (Misplaced),True,4,4,10,6,0.059,
+TC01,De 1 (4 buoc),De,4,A* (Manhattan),True,4,4,10,6,0.06,
+TC02,De 2 (6 buoc),De,6,BFS,True,6,43,74,31,0.105,
+TC02,De 2 (6 buoc),De,6,DFS,True,30,97,161,30,0.252,Gioi han do sau = 35
+TC02,De 2 (6 buoc),De,6,A* (Misplaced),True,6,6,13,7,0.04,
+TC02,De 2 (6 buoc),De,6,A* (Manhattan),True,6,6,13,7,0.059,
+TC03,De 3 (8 buoc),De,8,BFS,True,8,92,155,63,0.18,
+TC03,De 3 (8 buoc),De,8,DFS,True,34,49869,71407,30,127.4,Gioi han do sau = 35
+TC03,De 3 (8 buoc),De,8,A* (Misplaced),True,8,8,16,8,0.063,
+TC03,De 3 (8 buoc),De,8,A* (Manhattan),True,8,8,16,8,0.075,
+TC04,Trung binh 1 (10 buoc),Trung binh,10,BFS,True,10,339,540,201,0.617,
+TC04,Trung binh 1 (10 buoc),Trung binh,10,DFS,True,34,23509,35160,32,59.688,Gioi han do sau = 35
+TC04,Trung binh 1 (10 buoc),Trung binh,10,A* (Misplaced),True,10,25,49,24,0.138,
+TC04,Trung binh 1 (10 buoc),Trung binh,10,A* (Manhattan),True,10,10,21,11,0.094,
+TC05,Trung binh 2 (12 buoc),Trung binh,12,BFS,True,12,912,1490,578,1.787,
+TC05,Trung binh 2 (12 buoc),Trung binh,12,DFS,True,32,1598,2563,30,3.964,Gioi han do sau = 35
+TC05,Trung binh 2 (12 buoc),Trung binh,12,A* (Misplaced),True,12,56,103,47,0.242,
+TC05,Trung binh 2 (12 buoc),Trung binh,12,A* (Manhattan),True,12,12,24,12,0.103,
+TC06,Trung binh 3 (14 buoc),Trung binh,14,BFS,True,14,1852,2877,1025,3.37,
+TC06,Trung binh 3 (14 buoc),Trung binh,14,DFS,True,34,15489,23506,30,39.467,Gioi han do sau = 35
+TC06,Trung binh 3 (14 buoc),Trung binh,14,A* (Misplaced),True,14,179,307,128,0.743,
+TC06,Trung binh 3 (14 buoc),Trung binh,14,A* (Manhattan),True,14,14,27,13,0.12,
+TC07,Trung binh 4 (16 buoc),Trung binh,16,BFS,True,16,6055,9139,3087,11.51,
+TC07,Trung binh 4 (16 buoc),Trung binh,16,DFS,True,16,47332,68014,32,130.873,Gioi han do sau = 35
+TC07,Trung binh 4 (16 buoc),Trung binh,16,A* (Misplaced),True,16,581,955,374,2.318,
+TC07,Trung binh 4 (16 buoc),Trung binh,16,A* (Manhattan),True,16,75,132,57,0.506,
+TC08,Kho 1 (18 buoc),Kho,18,BFS,True,18,11765,17403,5639,22.655,
+TC08,Kho 1 (18 buoc),Kho,18,DFS,True,34,4355,6877,30,11.221,Gioi han do sau = 35
+TC08,Kho 1 (18 buoc),Kho,18,A* (Misplaced),True,18,1185,1915,726,4.428,
+TC08,Kho 1 (18 buoc),Kho,18,A* (Manhattan),True,18,124,212,88,0.814,
+TC09,Kho 2 (20 buoc),Kho,20,BFS,True,20,26932,37810,10880,52.237,
+TC09,Kho 2 (20 buoc),Kho,20,DFS,True,20,7857,12187,30,19.819,Gioi han do sau = 35
+TC09,Kho 2 (20 buoc),Kho,20,A* (Misplaced),True,20,2597,4213,1614,11.935,
+TC09,Kho 2 (20 buoc),Kho,20,A* (Manhattan),True,20,91,156,65,0.643,
+TC10,Kho 3 (22 buoc),Kho,22,BFS,True,22,66699,86785,20086,171.664,
+TC10,Kho 3 (22 buoc),Kho,22,DFS,True,34,49673,71211,32,131.947,Gioi han do sau = 35
+TC10,Kho 3 (22 buoc),Kho,22,A* (Misplaced),True,22,8432,13231,4785,47.434,
+TC10,Kho 3 (22 buoc),Kho,22,A* (Manhattan),True,22,278,470,192,2.461,
